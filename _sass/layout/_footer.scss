@@ -57,6 +57,29 @@
   }
 }
 
+.page__footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.5rem 1rem;
+
+  .page__footer-easter-egg {
+    margin-left: auto;
+    padding: 0.3rem 0.65rem;
+    border: 1px solid var(--global-dark-border-color);
+    border-radius: 1rem;
+    color: var(--global-text-color);
+    font-size: 0.75rem;
+    white-space: nowrap;
+
+    &:hover,
+    &:focus-visible {
+      border-color: currentColor;
+      text-decoration: underline;
+    }
+  }
+}
+
 .page__footer-copyright {
   font-family: $global-font-family;
   font-size: $type-size-7;
