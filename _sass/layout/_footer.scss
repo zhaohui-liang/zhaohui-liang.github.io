@@ -64,18 +64,27 @@
   gap: 0.5rem 1rem;
 
   .page__footer-easter-egg {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
     margin-left: auto;
-    padding: 0.3rem 0.65rem;
-    border: 1px solid var(--global-dark-border-color);
-    border-radius: 1rem;
-    color: var(--global-text-color);
-    font-size: 0.75rem;
+    padding: 0.45rem 1rem;
+    border: 1px solid #9a5d08;
+    border-radius: 999px;
+    background-color: #ffce52;
+    color: #251805;
+    font-size: 0.875rem;
+    font-weight: 700;
     white-space: nowrap;
 
-    &:hover,
+    &:hover {
+      background-color: #ffdf80;
+      text-decoration: none;
+    }
+
     &:focus-visible {
-      border-color: currentColor;
-      text-decoration: underline;
+      outline: 2px solid var(--global-text-color);
+      outline-offset: 3px;
     }
   }
 }
